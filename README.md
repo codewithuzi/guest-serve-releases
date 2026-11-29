@@ -14,15 +14,20 @@ The GuestServe source code remains private. This repository only contains releas
    - **Expected signing certificate hash:** `73313a100ce3027c0a252e65976874ed4e4a72e5a1f5ea200425c113912a59b8`
 3. Enable **Verify Latest Tag** if available.
 
+The app also checks this repository when opened/resumed and shows an **Update**
+banner that opens Obtainium. The operator still confirms the install in
+Obtainium and Android.
+
 The app is LAN-only. It connects to your own GuestServe backend at `http://<lan-host>:<port>/api/v1`; it does not use a Cloudflare hostname.
 
 ## Current release
 
-`v1.0.0`
+`v1.0.1`
 
-- APK: `guest-serve-1.0.0-release.apk`
-- APK SHA-256: `9ce7417628ac778f602708a03cf64fec3d85a34fc4e510d5b91185cd2a85c061`
-- Checksums: `guest-serve-v1.0.0-checksums.txt`
+- APK: `guest-serve-1.0.1-release.apk`
+- Version name/code: `1.0.1` / `2`
+- APK SHA-256: `7695377d1ba030c735bef6feb5dbb2faa4d381b1b353fe247df98d36a12916d0`
+- Checksums: `guest-serve-v1.0.1-checksums.txt`
 
 ## Publishing future updates
 
