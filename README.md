@@ -22,12 +22,12 @@ The app is LAN-only. It connects to your own GuestServe backend at `http://<lan-
 
 ## Current release
 
-`v1.0.1`
+`v1.0.2`
 
-- APK: `guest-serve-1.0.1-release.apk`
-- Version name/code: `1.0.1` / `2`
-- APK SHA-256: `7695377d1ba030c735bef6feb5dbb2faa4d381b1b353fe247df98d36a12916d0`
-- Checksums: `guest-serve-v1.0.1-checksums.txt`
+- APK: `guest-serve-1.0.2-release.apk`
+- Version name/code: `1.0.2` / `3`
+- APK SHA-256: `7f8be75bc367286e9e04c64eaccd5cdc88fc6cff141fe7def3c384294aea4446`
+- Checksums: `guest-serve-v1.0.2-checksums.txt`
 
 ## Publishing future updates
 
